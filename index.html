@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turbo Trial 3D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <h1>Turbo Trial 3D</h1>
+      <p>Reach the glowing finish ring before time runs out.</p>
+      <p><strong>Controls:</strong> W/S accelerate-brake, A/D steer, Space drift, R reset level.</p>
+      <div class="stats">
+        <span id="level">Level: 1</span>
+        <span id="time">Time: 60</span>
+        <span id="challenge">Challenge: Collect all stars</span>
+      </div>
+      <p id="message">Pick up speed and complete every challenge.</p>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
